@@ -2,6 +2,10 @@
 
 ## IT as BPE Enabler
 
+## [⬇ DOWNLOAD FINAL VIDEO (MP4)](https://github.com/ansari-dot/BPE-Assignment-3/raw/refs/heads/main/BPE_Assignment_3_Video.mp4)
+
+**Direct link — 1080p · 3 minutes · voice-only narration · 16.6 MB.** No need to open the video file page first.
+
 | Student details | |
 | --- | --- |
 | Name | Arsalan Saleem |
@@ -13,9 +17,9 @@
 ## Assignment files
 
 - [PowerPoint presentation (PPTX)](BPE_Assignment_3_Presentation.pptx) — six editable slides with speaker notes.
-- [Educational video (MP4)](BPE_Assignment_3_Video.mp4) — three-minute, 1080p presentation with narration and subtitles.
+- [Direct MP4 video download](https://github.com/ansari-dot/BPE-Assignment-3/raw/refs/heads/main/BPE_Assignment_3_Video.mp4) — three-minute, 1080p presentation with narration and subtitles.
 
-To download the video, open its file page and select **Download raw file**.
+If your browser opens the video instead of saving it, use its download or save option.
 
 ## Overview
 
